@@ -1390,5 +1390,9 @@
     }
   ],
   "collection": "demographics",
-  "version": "0.1.0"
+  "version": "0.1.0",
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-04-01"
+  }
 }

@@ -4,6 +4,8 @@
 
 Curated data available from the [Population Reference Bureau](https://www.prb.org/data/).
 
+This is a frozen snapshot and is no longer updated: PRB retired the datacenter.prb.org download service the updater used (it now redirects to the World Population Data Sheet site), so the data dates from the 2020 collection.
+
 ## Requirements
 
 The requirements can be installed with the following command:
