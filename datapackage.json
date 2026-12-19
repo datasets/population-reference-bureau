@@ -1,7 +1,7 @@
 {
   "name": "population-reference-bureau",
-  "title": "Population Reference Bureau Data",
-  "description": "Curated U.S. and international demographic indicators published by the Population Reference Bureau.",
+  "title": "Population Reference Bureau Indicators: World, Country and US State Demographics (2019 snapshot)",
+  "description": "In 2019 children under 15 were 41% of Africa's population, 16% of Europe's and 26% of the world's. 21 international indicators (population and its projections to 2035 and 2050, births, deaths, fertility, infant mortality, life expectancy, urban share, HIV, household size, income) for 209 countries and 24 regions in 2019, and 18 US indicators (population, age structure, births, deaths, poverty, income, migration, race and ethnicity) by state and county from 2000 to 2018, from the Population Reference Bureau. A frozen snapshot: PRB retired the download service the updater used, so nothing after the 2020 collection.",
   "profile": "data-package",
   "licenses": [
     {
@@ -1394,5 +1394,84 @@
   "upkeep": {
     "mode": "frozen",
     "snapshot": "2026-04-01"
-  }
+  },
+  "views": [
+    {
+      "name": "under-15-by-region",
+      "title": "Children under 15 are 41% of Africa's population and 16% of Europe's",
+      "description": "Share of the population aged under 15 in 2019, by world region (Population Reference Bureau, World Population Data Sheet).",
+      "resources": [
+        "international-age15"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 240,
+        "transform": [
+          {
+            "filter": {
+              "field": "NameFIPS",
+              "oneOf": [
+                "AFRICA AFRICA",
+                "LATIN AMERICA AND THE CARIBBEAN LATIN AMERICA AND THE CARIBBEAN",
+                "ASIA ASIA",
+                "OCEANIA ASIA",
+                "OCEANIA OCEANIA",
+                "NORTHERN AMERICA NORTHERN AMERICA",
+                "EUROPE EUROPE",
+                "WORLD WORLD"
+              ]
+            }
+          },
+          {
+            "calculate": "toNumber(datum.Data) * 100",
+            "as": "pct"
+          },
+          {
+            "calculate": "datum.NameFIPS == 'AFRICA AFRICA' ? 'Africa' : datum.NameFIPS == 'LATIN AMERICA AND THE CARIBBEAN LATIN AMERICA AND THE CARIBBEAN' ? 'Latin America and the Caribbean' : datum.NameFIPS == 'ASIA ASIA' ? 'Asia' : datum.NameFIPS == 'OCEANIA OCEANIA' ? 'Oceania' : datum.NameFIPS == 'NORTHERN AMERICA NORTHERN AMERICA' ? 'Northern America' : datum.NameFIPS == 'EUROPE EUROPE' ? 'Europe' : 'World'",
+            "as": "region"
+          }
+        ],
+        "mark": {
+          "type": "bar",
+          "color": "#111827"
+        },
+        "encoding": {
+          "y": {
+            "field": "region",
+            "type": "nominal",
+            "sort": "-x",
+            "axis": {
+              "title": null,
+              "labelLimit": 240
+            }
+          },
+          "x": {
+            "field": "pct",
+            "type": "quantitative",
+            "axis": {
+              "title": "Share of population under 15 (%)"
+            },
+            "scale": {
+              "domain": [
+                0,
+                50
+              ]
+            }
+          },
+          "tooltip": [
+            {
+              "field": "region",
+              "title": "Region"
+            },
+            {
+              "field": "pct",
+              "title": "Under 15 (%)",
+              "format": ".0f"
+            }
+          ]
+        }
+      }
+    }
+  ]
 }
