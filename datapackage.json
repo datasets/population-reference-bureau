@@ -12,14 +12,14 @@
   ],
   "sources": [
     {
-      "name": "Population Reference Bureau (U.S.)",
-      "path": "https://www.prb.org/usdata/",
-      "title": "Population Reference Bureau U.S. Data Center"
+      "name": "Population Reference Bureau (International)",
+      "title": "Population Reference Bureau, 2019 World Population Data Sheet (PDF)",
+      "path": "https://www.prb.org/app/uploads/2019/09/2019-world-population-data-sheet.pdf"
     },
     {
-      "name": "Population Reference Bureau (International)",
-      "path": "https://www.prb.org/international/",
-      "title": "Population Reference Bureau International Data Center"
+      "name": "Population Reference Bureau (U.S.)",
+      "title": "Population Reference Bureau (the US data centre these files came from has closed)",
+      "path": "https://www.prb.org/"
     }
   ],
   "resources": [
@@ -56,7 +56,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "World: Percent of Population Under Age 15",
+      "description": "Percent of Population Under Age 15. Unit: share of 1, so 0.25 is 25%."
     },
     {
       "name": "international-age65",
@@ -91,7 +93,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "World: Percent of Population Ages 65 and Older",
+      "description": "Percent of Population Ages 65 and Older. Unit: share of 1, so 0.25 is 25%."
     },
     {
       "name": "international-births",
@@ -126,7 +130,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "World: Births per 1,000 Population",
+      "description": "Births per 1,000 Population. Unit: per 1,000 people a year."
     },
     {
       "name": "international-deaths",
@@ -161,7 +167,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "World: Deaths per 1,000 Population",
+      "description": "Deaths per 1,000 Population. Unit: per 1,000 people a year."
     },
     {
       "name": "international-fertility",
@@ -196,7 +204,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "World: Total Fertility Rate",
+      "description": "Total Fertility Rate. Unit: children per woman."
     },
     {
       "name": "international-fp-demand-satisfied-married",
@@ -231,7 +241,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "World: Demand Satisfied by Modern Methods Among Married Women",
+      "description": "Demand Satisfied by Modern Methods Among Married Women. Unit: share of 1, so 0.25 is 25%."
     },
     {
       "name": "international-fp-total-modern",
@@ -266,7 +278,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "World: Percent of Married Women 15-49 Using Contraception, Modern Methods",
+      "description": "Percent of Married Women 15-49 Using Contraception, Modern Methods. Unit: share of 1, so 0.25 is 25%."
     },
     {
       "name": "international-fp-unmet-total",
@@ -301,7 +315,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "World: Unmet Need, Total",
+      "description": "Unmet Need, Total. Unit: share of 1, so 0.25 is 25%."
     },
     {
       "name": "international-gross-national-income",
@@ -336,7 +352,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "World: Gross National Income per Capita PPP",
+      "description": "Gross National Income per Capita PPP. Unit: US dollars at purchasing power parity."
     },
     {
       "name": "international-hh-one-person",
@@ -371,7 +389,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "World: Percent of Households With One-Person",
+      "description": "Percent of Households With One-Person. Unit: share of 1, so 0.25 is 25%."
     },
     {
       "name": "international-hh-size-av",
@@ -406,7 +426,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "World: Average Household Size",
+      "description": "Average Household Size. Unit: people."
     },
     {
       "name": "international-hiv-rate-female",
@@ -441,7 +463,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "World: Percent of Females Ages 15-24 With HIV/AIDS",
+      "description": "Percent of Females Ages 15-24 With HIV/AIDS. Unit: share of 1, so 0.25 is 25%."
     },
     {
       "name": "international-hiv-rate-male",
@@ -476,7 +500,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "World: Percent of Males Ages 15-24 With HIV/AIDS",
+      "description": "Percent of Males Ages 15-24 With HIV/AIDS. Unit: share of 1, so 0.25 is 25%."
     },
     {
       "name": "international-infant-mortality",
@@ -511,7 +537,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "World: Infant Mortality Rate",
+      "description": "Infant Mortality Rate. Unit: deaths under age 1 per 1,000 births."
     },
     {
       "name": "international-life-expectancy-birth-female",
@@ -546,7 +574,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "World: Life Expectancy at Birth, Females",
+      "description": "Life Expectancy at Birth, Females. Unit: years."
     },
     {
       "name": "international-life-expectancy-birth-male",
@@ -581,7 +611,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "World: Life Expectancy at Birth, Males",
+      "description": "Life Expectancy at Birth, Males. Unit: years."
     },
     {
       "name": "international-population-2035",
@@ -616,7 +648,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "World: Population mid-2035",
+      "description": "Population mid-2035. Unit: millions of people."
     },
     {
       "name": "international-population-2050",
@@ -651,7 +685,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "World: Population mid-2050",
+      "description": "Population mid-2050. Unit: millions of people."
     },
     {
       "name": "international-population",
@@ -686,7 +722,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "World: Population mid-2019",
+      "description": "Population mid-2019. Unit: millions of people."
     },
     {
       "name": "international-rate-natural-increase",
@@ -721,7 +759,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "World: Rate of Natural Increase",
+      "description": "Rate of Natural Increase. Unit: share of 1, so 0.25 is 25%."
     },
     {
       "name": "international-urban",
@@ -756,7 +796,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "World: Percent of Population Living in Urban Areas",
+      "description": "Percent of Population Living in Urban Areas. Unit: share of 1, so 0.25 is 25%."
     },
     {
       "name": "us-age18",
@@ -774,7 +816,7 @@
           },
           {
             "name": "TimeFrame",
-            "type": "integer",
+            "type": "string",
             "format": "default"
           },
           {
@@ -791,7 +833,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "US: Percent of the Population Under Age 18",
+      "description": "Percent of the Population Under Age 18. Unit: share of 1, so 0.25 is 25%."
     },
     {
       "name": "us-age65",
@@ -809,7 +853,7 @@
           },
           {
             "name": "TimeFrame",
-            "type": "integer",
+            "type": "string",
             "format": "default"
           },
           {
@@ -826,7 +870,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "US: Percent of the Population Ages 65 and Older",
+      "description": "Percent of the Population Ages 65 and Older. Unit: share of 1, so 0.25 is 25%."
     },
     {
       "name": "us-bachelors-degree",
@@ -844,7 +890,7 @@
           },
           {
             "name": "TimeFrame",
-            "type": "integer",
+            "type": "string",
             "format": "default"
           },
           {
@@ -861,7 +907,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "US: Percent of Adults Ages 25 and Older Who Have Completed a Bachelor's Degree or Higher",
+      "description": "Percent of Adults Ages 25 and Older Who Have Completed a Bachelor's Degree or Higher. Unit: share of 1, so 0.25 is 25%."
     },
     {
       "name": "us-births",
@@ -879,7 +927,7 @@
           },
           {
             "name": "TimeFrame",
-            "type": "integer",
+            "type": "string",
             "format": "default"
           },
           {
@@ -896,7 +944,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "US: Total Births",
+      "description": "Total Births. Unit: number in the year."
     },
     {
       "name": "us-deaths",
@@ -914,7 +964,7 @@
           },
           {
             "name": "TimeFrame",
-            "type": "integer",
+            "type": "string",
             "format": "default"
           },
           {
@@ -931,7 +981,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "US: Total Deaths",
+      "description": "Total Deaths. Unit: number in the year."
     },
     {
       "name": "us-elderly-support-ratio",
@@ -949,7 +1001,7 @@
           },
           {
             "name": "TimeFrame",
-            "type": "integer",
+            "type": "string",
             "format": "default"
           },
           {
@@ -966,7 +1018,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "US: Elderly Support Ratio",
+      "description": "Elderly Support Ratio. Unit: people of working age for each person aged 65 or over."
     },
     {
       "name": "us-fertility",
@@ -984,7 +1038,7 @@
           },
           {
             "name": "TimeFrame",
-            "type": "integer",
+            "type": "string",
             "format": "default"
           },
           {
@@ -1001,7 +1055,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "US: Total Fertility Rate",
+      "description": "Total Fertility Rate. Unit: children per woman."
     },
     {
       "name": "us-foreign-born",
@@ -1019,7 +1075,7 @@
           },
           {
             "name": "TimeFrame",
-            "type": "integer",
+            "type": "string",
             "format": "default"
           },
           {
@@ -1036,7 +1092,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "US: Percent of the Population Born Outside of the United States",
+      "description": "Percent of the Population Born Outside of the United States. Unit: share of 1, so 0.25 is 25%."
     },
     {
       "name": "us-gini",
@@ -1054,7 +1112,7 @@
           },
           {
             "name": "TimeFrame",
-            "type": "integer",
+            "type": "string",
             "format": "default"
           },
           {
@@ -1071,7 +1129,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "US: Gini Index of Income Inequality",
+      "description": "Gini Index of Income Inequality. Unit: index from 0 to 100."
     },
     {
       "name": "us-income",
@@ -1089,7 +1149,7 @@
           },
           {
             "name": "TimeFrame",
-            "type": "integer",
+            "type": "string",
             "format": "default"
           },
           {
@@ -1106,7 +1166,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "US: Median Household Income",
+      "description": "Median Household Income. Unit: US dollars."
     },
     {
       "name": "us-living-alone",
@@ -1124,7 +1186,7 @@
           },
           {
             "name": "TimeFrame",
-            "type": "integer",
+            "type": "string",
             "format": "default"
           },
           {
@@ -1141,7 +1203,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "US: Percent of the Population Living Alone",
+      "description": "Percent of the Population Living Alone. Unit: share of 1, so 0.25 is 25%."
     },
     {
       "name": "us-marriage-age-men",
@@ -1159,7 +1223,7 @@
           },
           {
             "name": "TimeFrame",
-            "type": "integer",
+            "type": "string",
             "format": "default"
           },
           {
@@ -1176,7 +1240,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "US: Median Age at First Marriage, men",
+      "description": "Median Age at First Marriage, men. Unit: years."
     },
     {
       "name": "us-marriage-age-women",
@@ -1194,7 +1260,7 @@
           },
           {
             "name": "TimeFrame",
-            "type": "integer",
+            "type": "string",
             "format": "default"
           },
           {
@@ -1211,7 +1277,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "US: Median Age at First Marriage, women",
+      "description": "Median Age at First Marriage, women. Unit: years."
     },
     {
       "name": "us-migration",
@@ -1229,7 +1297,7 @@
           },
           {
             "name": "TimeFrame",
-            "type": "integer",
+            "type": "string",
             "format": "default"
           },
           {
@@ -1246,7 +1314,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "US: Net Migration Counts",
+      "description": "Net Migration Counts. Unit: net number of people over the period."
     },
     {
       "name": "us-population-change",
@@ -1264,7 +1334,7 @@
           },
           {
             "name": "TimeFrame",
-            "type": "integer",
+            "type": "string",
             "format": "default"
           },
           {
@@ -1281,7 +1351,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "US: Percent Population Change",
+      "description": "Percent Population Change. Unit: share of 1, so 0.25 is 25%."
     },
     {
       "name": "us-population",
@@ -1299,7 +1371,7 @@
           },
           {
             "name": "TimeFrame",
-            "type": "integer",
+            "type": "string",
             "format": "default"
           },
           {
@@ -1316,7 +1388,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "US: Total Population",
+      "description": "Total Population. Unit: people."
     },
     {
       "name": "us-poverty",
@@ -1334,7 +1408,7 @@
           },
           {
             "name": "TimeFrame",
-            "type": "integer",
+            "type": "string",
             "format": "default"
           },
           {
@@ -1351,7 +1425,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "US: Percent of the Population Living in Poverty",
+      "description": "Percent of the Population Living in Poverty. Unit: share of 1, so 0.25 is 25%."
     },
     {
       "name": "us-race-ethnicity",
@@ -1369,7 +1445,7 @@
           },
           {
             "name": "TimeFrame",
-            "type": "integer",
+            "type": "string",
             "format": "default"
           },
           {
@@ -1386,7 +1462,9 @@
         "missingValues": [
           ""
         ]
-      }
+      },
+      "title": "US: Percent of the Population That Are Racial/Ethnic Minorities",
+      "description": "Percent of the Population That Are Racial/Ethnic Minorities. Unit: share of 1, so 0.25 is 25%."
     }
   ],
   "collection": "demographics",
