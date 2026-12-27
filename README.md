@@ -2,7 +2,7 @@
 
 # Population Reference Bureau
 
-In 2019 children under 15 were 41% of Africa's population, 16% of Europe's and 26% of the world's. 21 international indicators (population and its projections to 2035 and 2050, births, deaths, fertility, infant mortality, life expectancy, urban share, HIV, household size, income) for 209 countries and 24 regions in 2019, and 18 US indicators (population, age structure, births, deaths, poverty, income, migration, race and ethnicity) by state and, for most, by county, 2000 to 2018, from the [Population Reference Bureau](https://www.prb.org/). A frozen snapshot: PRB retired the download service the updater used, so nothing after the 2020 collection.
+In 2019 children under 15 were 41% of Africa's population, 16% of Europe's and 26% of the world's. 21 international indicators (population and its projections to 2035 and 2050, births, deaths, fertility, infant mortality, life expectancy, urban share, HIV, household size, income) for 209 countries and 24 regions in 2019, and 18 US indicators (population, age structure, births, deaths, poverty, income, migration, race and ethnicity) by state and, for most, by county, 1999 to 2018, from the [Population Reference Bureau](https://www.prb.org/). A frozen snapshot: PRB retired the download service the updater used, so nothing after the 2020 collection.
 
 This is a frozen snapshot and is no longer updated: PRB retired the datacenter.prb.org download service the updater used (it now redirects to the World Population Data Sheet site), so the data dates from the 2020 collection.
 
@@ -20,7 +20,7 @@ Every file has the same four columns: `Type` (world, sub-region, country, state 
 | international-fp-demand-satisfied-married | Demand Satisfied by Modern Methods Among Married Women | share of 1, so 0.25 is 25% |
 | international-fp-total-modern | Percent of Married Women 15-49 Using Contraception, Modern Methods | share of 1, so 0.25 is 25% |
 | international-fp-unmet-total | Unmet Need, Total | share of 1, so 0.25 is 25% |
-| international-gross-national-income | Gross National Income per Capita PPP | US dollars at purchasing power parity |
+| international-gross-national-income | Gross National Income per Capita PPP, 2018 | US dollars at purchasing power parity |
 | international-hh-one-person | Percent of Households With One-Person | share of 1, so 0.25 is 25% |
 | international-hh-size-av | Average Household Size | people |
 | international-hiv-rate-female | Percent of Females Ages 15-24 With HIV/AIDS | share of 1, so 0.25 is 25% |
@@ -42,7 +42,7 @@ Every file has the same four columns: `Type` (world, sub-region, country, state 
 | us-fertility | Total Fertility Rate | children per woman |
 | us-foreign-born | Percent of the Population Born Outside of the United States | share of 1, so 0.25 is 25% |
 | us-gini | Gini Index of Income Inequality | index from 0 to 100 |
-| us-income | Median Household Income | US dollars |
+| us-income | Median Household Income | US dollars, adjusted for inflation |
 | us-living-alone | Percent of the Population Living Alone | share of 1, so 0.25 is 25% |
 | us-marriage-age-men | Median Age at First Marriage, men | years |
 | us-marriage-age-women | Median Age at First Marriage, women | years |
@@ -53,6 +53,8 @@ Every file has the same four columns: `Type` (world, sub-region, country, state 
 | us-race-ethnicity | Percent of the Population That Are Racial/Ethnic Minorities | share of 1, so 0.25 is 25% |
 
 In the two HIV files a 0 means less than 0.1%, not none.
+
+The world files are all marked 2019, the year of the data sheet, but some figures are older: income per person is for 2018, and household sizes come from each country's latest census or survey since 2010. US income is adjusted for inflation, to about 2017 dollars, so the 1999 figures are nearly half as much again as those the census reported at the time.
 
 ## Source and terms
 
