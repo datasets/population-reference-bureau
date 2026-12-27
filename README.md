@@ -54,7 +54,7 @@ Every file has the same four columns: `Type` (world, sub-region, country, state 
 
 In the two HIV files a 0 means less than 0.1%, not none.
 
-The world files are all marked 2019, the year of the data sheet, but some figures are older: income per person is for 2018, and household sizes come from each country's latest census or survey since 2010. US income is adjusted for inflation, to about 2017 dollars, so the 1999 figures are nearly half as much again as those the census reported at the time.
+The world files are all marked 2019, the year of the data sheet, but some figures are older: income per person and HIV rates are for 2018, household sizes come from each country's latest census or survey since 2010, and contraceptive use from surveys since 2005. US income is adjusted for inflation, to about 2017 dollars, so the 1999 figures are nearly half as much again as those the census reported at the time.
 
 ## Source and terms
 
